@@ -1,0 +1,93 @@
+================================================================================
+Question:
+What is AI RMF?
+
+Answer:
+Based on the provided context, the AI RMF (Artificial Intelligence Risk Management Framework) refers to a framework developed by NIST (with input from the private and public sectors) to help organizations address the risks of AI systems in practice. 
+
+Additionally, the text specifies that:
+* It includes four specific functions described in its "Core": **GOVERN, MAP, MEASURE, and MANAGE** (Part 2).
+* It strives to be risk-based, resource-efficient, pro-innovation, and voluntary; consensus-driven; and written in clear, plain language understandable to a broad audience (Appendix D).
+* The AI RMF refers to an **AI system** as "an engineered or machine-based system that can, for a given set of objectives, generate outputs such as predictions, recommendations, or decisions influencing real or virtual environments."
+
+Sources:
+- nist.ai.100-1.pdf | Page 47
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 8
+
+================================================================================
+Question:
+What are the four functions of AI RMF?
+
+Answer:
+Based on the provided context, the four functions of the AI RMF Core are:
+
+1. GOVERN
+2. MAP
+3. MEASURE
+4. MANAGE
+
+Sources:
+- nist.ai.100-1.pdf | Page 25
+- nist.ai.100-1.pdf | Page 26
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 8
+
+================================================================================
+Question:
+What is the purpose of GitLab's code of conduct?
+
+Answer:
+Based on the provided context, GitLab's Code of Business Conduct and Ethics summarizes the ethical standards for all directors, officers, employees, and contractors of GitLab and its subsidiaries, serves as a reminder of the seriousness of the company's commitment to its values, and reinforces GitLab's commitment to the highest standards of legal and ethical business conduct.
+
+Sources:
+- GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 1
+- GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 10
+- GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 6
+
+================================================================================
+Question:
+What is LCMM-VAE?
+
+Answer:
+Based on the provided context, LCMM-VAE is a model that builds on the LMM-VAE of Ong et al. (2025)—which places a linear mixed model in the latent space of a VAE—by adding a latent-class level, learning the random-effect covariances, and updating the mixed-model block in closed form.
+
+Sources:
+- 2611.32391v1.pdf | Page 22
+- 2611.32391v1.pdf | Page 24
+- 2611.32391v1.pdf | Page 25
+- 2611.32391v1.pdf | Page 31
+- 2611.32391v1.pdf | Page 8
+
+================================================================================
+Question:
+What regulations are covered in the RBI handbook?
+
+Answer:
+Based on the provided context, the handbook provides a tabular summary of all major regulations issued by the Reserve Bank, organized into six different chapters:
+- Chapter I: Introduction
+- Chapter II: Licensing of New Institutions
+- Chapter III: Governance and Ownership Framework
+- Chapter IV: Prudential Norms and Capital Regulations
+- Chapter V: Conduct Related Regulations
+- Chapter VI: Resolution of Regulated Entities
+
+Sources:
+- RBI-HandbookofRegulations.pdf | Page 4
+- RBI-HandbookofRegulations.pdf | Page 5
+- RBI-HandbookofRegulations.pdf | Page 55
+
+================================================================================
+Question:
+Who won FIFA World Cup 2022?
+
+Answer:
+I don't know.
+
+================================================================================
+Question:
+Who is the Prime Minister of India?
+
+Answer:
+I don't know.
+
