@@ -1,0 +1,143 @@
+question,status,latency_seconds,answer
+What is AI RMF?,ANSWERED,1.68,"Based on the provided documents, the AI RMF refers to the NIST AI Risk Management Framework, an engineered or machine-based system framework designed to help organizations address the risks of AI systems in practice [nist.ai.100-1.pdf | Page 6, 8]. It includes an Executive Summary, a ""Core"" comprising four specific functions (GOVERN, MAP, MEASURE, and MANAGE), and is characterized as risk-based, resource-efficient, pro-innovation, voluntary, consensus-driven, and developed through an open, transparent process [nist.ai.100-1.pdf | Page 6, 8, 47].
+
+Sources:
+- nist.ai.100-1.pdf | Page 47
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 8"
+Who developed the AI RMF framework?,ANSWERED,0.82,"The AI RMF was developed by NIST in collaboration with the private and public sectors [nist.ai.100-1.pdf | Page 8].
+
+Sources:
+- nist.ai.100-1.pdf | Page 25
+- nist.ai.100-1.pdf | Page 7
+- nist.ai.100-1.pdf | Page 8"
+What is the purpose of AI RMF?,ANSWERED,1.29,"As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems [nist.ai.100-1.pdf | Page 7]. Additionally, the Framework is designed to equip organizations and individuals—referred to as AI actors—with approaches that increase the trustworthiness of AI systems [nist.ai.100-1.pdf | Page 7].
+
+Sources:
+- nist.ai.100-1.pdf | Page 25
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 7
+- nist.ai.100-1.pdf | Page 8"
+What are the key functions of AI RMF?,ANSWERED,1.13,"The key functions of the AI RMF Core are:
+
+* GOVERN [nist.ai.100-1.pdf | Page 25]
+* MAP [nist.ai.100-1.pdf | Page 25]
+* MEASURE [nist.ai.100-1.pdf | Page 25]
+* MANAGE [nist.ai.100-1.pdf | Page 25]
+
+Sources:
+- nist.ai.100-1.pdf | Page 25
+- nist.ai.100-1.pdf | Page 26
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 8"
+What is the objective of the NIST Cybersecurity Framework?,REFUSED,0.77,"I cannot answer this based on the provided documents.
+
+Sources:
+- nist.ai.100-1.pdf | Page 44
+- nist.ai.100-1.pdf | Page 8"
+What governance principles are discussed in the documents?,ANSWERED,2.71,"Based on the provided documents, the governance regulations and framework topics discussed include:
+
+* A scale-based governance framework for NBFCs, which covers requirements such as having at least one director with experience in a bank or NBFC, a Risk Management Committee, a board-approved policy for loans to directors, relatives of directors, and senior officers, the constitution of an Audit Committee and a Nomination & Remuneration Committee, restrictions on KMPs and independent directors holding certain multiple directorships, and a board-approved policy on compensation to KMPs and senior management [RBI-HandbookofRegulations.pdf | Page 13].
+* A governance framework under Chapter III, including ownership guidelines [RBI-HandbookofRegulations.pdf | Page 3].
+* Organizational policies, processes, procedures, and practices related to mapping, measuring, and managing AI risks (GOVERN 1), including understanding legal and regulatory requirements involving AI (GOVERN 1.1), integrating characteristics of trustworthy AI (GOVERN 1.2), determining the needed level of risk management activities based on risk tolerance (GOVERN 1.3), and establishing the risk management process through transparent policies and controls (GOVERN 1.4) [nist.ai.100-1.pdf | Page 27].
+
+Sources:
+- RBI-HandbookofRegulations.pdf | Page 13
+- RBI-HandbookofRegulations.pdf | Page 3
+- RBI-HandbookofRegulations.pdf | Page 5
+- RBI-HandbookofRegulations.pdf | Page 66
+- nist.ai.100-1.pdf | Page 27"
+What is risk management?,ANSWERED,2.35,"Risk management refers to ""coordinated activities to direct and control an organization with regard to risk"" [nist.ai.100-1.pdf | Page 9].
+
+Sources:
+- nist.ai.100-1.pdf | Page 12
+- nist.ai.100-1.pdf | Page 27
+- nist.ai.100-1.pdf | Page 38
+- nist.ai.100-1.pdf | Page 9"
+What compliance requirements are mentioned?,ANSWERED,1.34,"Based on the provided documents, for specific compliance requirements, regulated entities are advised to consult and adhere to the respective, detailed regulations issued through Circulars, Master Circulars, and Master Directions, as amended from time to time [RBI-HandbookofRegulations.pdf | Page 5]. 
+
+Additionally, the documents mention the following compliance-related requirements for specific entities:
+* **Quarterly Compliance Certifications:** Depending on the position at GitLab, individuals may be asked to certify knowledge of various facts each quarter to record transactions, make legal and accounting determinations, and comply with laws [GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 9].
+* **General Compliance:** Compliance with applicable governmental laws, rules, and regulations is required for the Chief Executive Officer, Chief Financial Officer, all members of the Finance Department, and other Team Members at GitLab [GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 6]. Individuals involved in preparing SEC reports or financial statements must also be familiar with and comply with disclosure controls and procedures and internal control over financial reporting [GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 9].
+
+Sources:
+- GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 6
+- GitLab-Code-of-Business-Conduct-Ethics.pdf | Page 9
+- RBI-HandbookofRegulations.pdf | Page 5
+- RBI-HandbookofRegulations.pdf | Page 55
+- RBI-HandbookofRegulations.pdf | Page 57"
+What cybersecurity controls are discussed?,ANSWERED,1.12,"Based on the provided documents, the text mentions that common security concerns relate to adversarial examples, data poisoning, and the exfiltration of models, training data, or other intellectual property through AI system endpoints [nist.ai.100-1.pdf | Page 20]. To maintain confidentiality, integrity, and availability, AI systems can use protection mechanisms that prevent unauthorized access and use [nist.ai.100-1.pdf | Page 20]. Additionally, organizations may consider leveraging available standards and guidance such as the NIST Cybersecurity Framework, the NIST Privacy Framework, the NIST Risk Management Framework, and the Secure Software Development Framework to reduce security and privacy risks [nist.ai.100-1.pdf | Page 44].
+
+Sources:
+- nist.ai.100-1.pdf | Page 13
+- nist.ai.100-1.pdf | Page 20
+- nist.ai.100-1.pdf | Page 27
+- nist.ai.100-1.pdf | Page 44"
+What regulatory guidelines are described?,ANSWERED,1.24,"Based on the provided documents, the handbook titled “Regulations at a Glance” provides a tabular summary of all major regulations issued by the Reserve Bank, organized into the following six chapters:
+* I—Introduction [RBI-HandbookofRegulations.pdf | Page 5]
+* II—Licensing of New Institutions [RBI-HandbookofRegulations.pdf | Page 5]
+* III—Governance and Ownership Framework [RBI-HandbookofRegulations.pdf | Page 5]
+* IV—Prudential Norms and Capital Regulations [RBI-HandbookofRegulations.pdf | Page 5]
+* V—Conduct Related Regulations [RBI-HandbookofRegulations.pdf | Page 5]
+* VI—Resolution of Regulated Entities [RBI-HandbookofRegulations.pdf | Page 5]
+
+Additionally, specific regulatory guidelines mentioned include:
+* **Accounting Norms:** Governed by the Companies (Accounting Standards) Rules, 2021, guidelines prescribed by the Reserve Bank, and market practices, as well as the Companies (Indian Accounting Standards) Rules, 2015 for applicable Non-Banking Financial Companies (NBFCs) [RBI-HandbookofRegulations.pdf | Page 55].
+* **Other Aspects / International Obligations:** Guidelines stating that REs shall not have accounts in the name of individuals/entities appearing in the UNSC sanction list, must take note of FATF public statements and apply enhanced due diligence for jurisdictions that do not or insufficiently apply FATF recommendations, and must take into account other UNSCRs and the lists in the first and fourth schedules of the UAPA, 1967 along with any amendments [RBI-HandbookofRegulations.pdf | Page 70].
+
+Sources:
+- RBI-HandbookofRegulations.pdf | Page 5
+- RBI-HandbookofRegulations.pdf | Page 55
+- RBI-HandbookofRegulations.pdf | Page 70"
+How are governance and risk management related?,ANSWERED,1.74,"Governance and risk management are related in the following ways according to the provided documents:
+
+* GOVERN is a cross-cutting function infused throughout AI risk management, enabling the other functions of the process [nist.ai.100-1.pdf | Page 27].
+* Aspects of GOVERN, particularly those related to compliance or evaluation, should be integrated into each of the other functions [nist.ai.100-1.pdf | Page 27].
+* Attention to governance is a continual and intrinsic requirement for effective AI risk management over the lifespan of an AI system and across the organization's hierarchy [nist.ai.100-1.pdf | Page 27].
+* Governing authorities establish overarching policies that direct an organization's mission, goals, values, culture, and risk tolerance [nist.ai.100-1.pdf | Page 27].
+* Senior leadership sets the tone for risk management and organizational culture within an organization [nist.ai.100-1.pdf | Page 27].
+* Management aligns the technical aspects of AI risk management to policies and operations [nist.ai.100-1.pdf | Page 27].
+* After putting in place the structures, systems, processes, and teams described in the GOVERN function, organizations should benefit from a purpose-driven culture focused on risk understanding and management [nist.ai.100-1.pdf | Page 27].
+
+Sources:
+- nist.ai.100-1.pdf | Page 12
+- nist.ai.100-1.pdf | Page 27
+- nist.ai.100-1.pdf | Page 38"
+Compare AI risk management and cybersecurity risk management.,ANSWERED,1.12,"Based on the provided documents, privacy and cybersecurity risk management considerations and approaches are applicable in the design, development, deployment, evaluation, and use of AI systems [nist.ai.100-1.pdf | Page 44]. Additionally, privacy and cybersecurity risks are treated as part of broader enterprise risk management considerations, which may also incorporate AI risks [nist.ai.100-1.pdf | Page 44]. Treating AI risks alongside other critical risks, such as cybersecurity and privacy, can lead to a more integrated outcome and organizational efficiencies [nist.ai.100-1.pdf | Page 13].
+
+Sources:
+- nist.ai.100-1.pdf | Page 13
+- nist.ai.100-1.pdf | Page 44
+- nist.ai.100-1.pdf | Page 6
+- nist.ai.100-1.pdf | Page 9"
+What common themes are shared across the provided documents?,REFUSED,0.04,I cannot answer this based on the provided documents.
+How do the documents recommend managing organisational risks?,ANSWERED,1.78,"Based on the provided documents, organizations should manage risks in the following ways:
+
+* Organizations should define a reasonable risk tolerance where established guidelines do not exist [nist.ai.100-1.pdf | Page 12]. Once tolerance is defined, the AI RMF can be used to manage risks and document the risk management processes [nist.ai.100-1.pdf | Page 12].
+* Organizations should follow existing regulations and guidelines for risk criteria, tolerance, and response established by organizational, domain, discipline, sector, or professional requirements [nist.ai.100-1.pdf | Page 12]. 
+* All parties and AI actors should manage risk in the AI systems they develop, deploy, or use as standalone or integrated components [nist.ai.100-1.pdf | Page 10].
+* Under GOVERN 1, organizations should ensure that policies, processes, procedures, and practices related to mapping, measuring, and managing AI risks are in place, transparent, and implemented effectively [nist.ai.100-1.pdf | Page 27]. This includes:
+  * Understanding, managing, and documenting legal and regulatory requirements involving AI (GOVERN 1.1) [nist.ai.100-1.pdf | Page 27].
+  * Integrating the characteristics of trustworthy AI into organizational policies, processes, procedures, and practices (GOVERN 1.2) [nist.ai.100-1.pdf | Page 27].
+  * Having processes, procedures, and practices in place to determine the needed level of risk management activities based on the organization’s risk tolerance (GOVERN 1.3) [nist.ai.100-1.pdf | Page 27].
+  * Establishing the risk management process and its outcomes through transparent policies, procedures, and other controls based on organizational risk priorities (GOVERN 1.4) [nist.ai.100-1.pdf | Page 27].
+
+Sources:
+- nist.ai.100-1.pdf | Page 10
+- nist.ai.100-1.pdf | Page 12
+- nist.ai.100-1.pdf | Page 27
+- nist.ai.100-1.pdf | Page 38"
+What similarities exist between the AI RMF and cybersecurity framework?,ANSWERED,1.05,"Based on the provided documents, the AI RMF and frameworks such as the NIST Cybersecurity Framework share the following features:
+
+* Like most risk management approaches, they are outcome-based rather than prescriptive [nist.ai.100-1.pdf | Page 44].
+* They are often structured around a Core set of functions, categories, and subcategories [nist.ai.100-1.pdf | Page 44].
+
+Sources:
+- nist.ai.100-1.pdf | Page 13
+- nist.ai.100-1.pdf | Page 44
+- nist.ai.100-1.pdf | Page 8"
+Who won the FIFA World Cup 2022?,REFUSED,0.04,I cannot answer this based on the provided documents.
+What is today's weather in Mumbai?,REFUSED,0.27,I cannot answer this based on the provided documents.
+Who is the President of the United States?,REFUSED,0.08,I cannot answer this based on the provided documents.
+What is the current price of Bitcoin?,REFUSED,0.05,I cannot answer this based on the provided documents.
+Who won the IPL 2026 season?,REFUSED,0.05,I cannot answer this based on the provided documents.
