@@ -769,12 +769,6 @@ Perform similarity search
 - Fast retrieval
 - Industry-standard vector search library
 
-### Alternatives Considered
-
-- Pinecone
-- ChromaDB
-- Weaviate
-
 ### Reason for Selection
 
 The assignment required a lightweight system with no cloud dependency.
@@ -923,13 +917,6 @@ Gemini 3.5 Flash Lite
 - Suitable for Question Answering
 - Easy API integration
 
-### Alternatives Considered
-
-- Grok
-- OpenAI GPT
-- Claude
-- Local Models
-
 ### Reason for Selection
 
 Provided an excellent balance between:
@@ -959,39 +946,7 @@ I don't know.
 
 # Challenges Encountered
 
-## Challenge 1: LangChain Import Changes
-
-Error:
-
-```text
-ModuleNotFoundError
-```
-
-Solution:
-
-Updated imports to newer LangChain versions.
-
----
-
-## Challenge 2: PyMuPDF Deprecation
-
-Warning:
-
-```text
-fitz is deprecated
-```
-
-Solution:
-
-Migrated to:
-
-```python
-import pymupdf
-```
-
----
-
-## Challenge 3: Chunk Size Selection
+## Challenge 1: Chunk Size Selection
 
 Observation:
 
@@ -1010,7 +965,7 @@ chunk_overlap = 200
 
 ---
 
-## Challenge 4: Threshold Misconfiguration
+## Challenge 2: Threshold Misconfiguration
 
 Initial threshold:
 
@@ -1034,7 +989,7 @@ SIMILARITY_THRESHOLD = 1.0
 
 ---
 
-## Challenge 5: Gemini Model Availability
+## Challenge 3: Gemini Model Availability
 
 Issue:
 
